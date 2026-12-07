@@ -1,7 +1,13 @@
 # Octupus.Cracked
+<img width="1719" height="1063" alt="image" src="https://github.com/user-attachments/assets/ac155811-e4d7-4a18-99ba-7fe0df9885b3" />
+
+
+
+
 # Malware Analysis Report: Octoplus CRACKED.rar (Trojanized HackTool)
 <img width="1759" height="1060" alt="image" src="https://github.com/user-attachments/assets/c56c2e19-d670-4093-b098-6473be196af6" />
 
+<img width="1597" height="925" alt="image" src="https://github.com/user-attachments/assets/7aa912b2-3417-499e-9481-3c0d6a821202" />
 
 ## 📌 General Information
 
